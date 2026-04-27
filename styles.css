@@ -1,0 +1,91 @@
+:root {
+  --bg: #101418;
+  --panel: #1b232b;
+  --line: #2a3440;
+  --text: #eff4f8;
+  --accent: #4dd0e1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+.toolbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: #141a20;
+}
+.title { font-weight: 700; }
+.style-switcher select {
+  border: 1px solid #394855;
+  background: #0f151b;
+  color: #fff;
+  padding: 4px 8px;
+}
+#roomJump button {
+  margin-right: 8px;
+  border: 1px solid #48606c;
+  background: #162027;
+  color: #d9e8ed;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+#roomJump button.active {
+  border-color: var(--accent);
+  color: #0b1114;
+  background: var(--accent);
+}
+#viewerWrap {
+  position: relative;
+  min-height: 480px;
+}
+#viewer {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+#hint {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  padding: 6px 10px;
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 6px;
+  font-size: 13px;
+}
+#hotspots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hotspot {
+  position: absolute;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+  border-radius: 999px;
+  border: 1px solid #fff;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.minimap-panel {
+  border-top: 1px solid var(--line);
+  padding: 8px 12px 12px;
+  background: var(--panel);
+}
+#minimap {
+  width: 100%;
+  height: 220px;
+  background: #0f151b;
+  border: 1px solid #2f3f4d;
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>浴室户型 VR 全景浏览</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="title">浴室户型 VR 全景浏览系统</div>
+      <label class="style-switcher">
+        装修风格：
+        <select id="styleSelect">
+          <option value="french">法式风</option>
+          <option value="modern">现代风</option>
+          <option value="wood">原木风</option>
+          <option value="nature">自然风</option>
+        </select>
+      </label>
+      <div class="room-jump" id="roomJump"></div>
+    </header>
+
+    <main id="viewerWrap">
+      <canvas id="viewer"></canvas>
+      <div id="hint">鼠标拖拽旋转视角，滚轮缩放，点击热点切换房间</div>
+      <div id="hotspots"></div>
+    </main>
+
+    <footer class="minimap-panel">
+      <canvas id="minimap" width="1000" height="220"></canvas>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
